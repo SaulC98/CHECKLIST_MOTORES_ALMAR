@@ -1,19 +1,18 @@
-CHECKLIST MOTORES ALMAR - ANDROID
+CHECKLIST MOTORES ALMAR - CATALOGO DE ACTIVOS
 
-USO EN ANDROID
-1. Descarga CHECKLIST_MOTORES_ALMAR_ANDROID.zip en el celular.
-2. Abre la app Archivos / Mis archivos y extrae el ZIP en una carpeta.
-3. Entra a la carpeta extraída y abre index.html con Chrome.
-4. Completa la inspección. El avance se guarda en ese navegador/dispositivo.
-5. Pulsa GENERAR REPORTE EXCEL. Se descargará un archivo .xlsx que puedes enviar por WhatsApp o correo.
+Actualización:
+- Se incorporó el listado de activos del archivo "minuta activos fijo_mantenimiento.xlsx".
+- 46 motores cargados.
+- El técnico selecciona primero la estación y luego el motor.
+- Al seleccionar el motor se completan automáticamente código SAP, posición y número de serie.
+- Marca y modelo permanecen editables porque no constan en el listado fuente.
+- El catálogo se carga localmente y funciona sin conexión después de que la aplicación haya sido cargada y almacenada en caché.
 
-IMPORTANTE
-- No requiere internet para generar el Excel.
-- Mantén index.html, data.js y xlsx_offline.js juntos en la misma carpeta.
-- No borres los datos del navegador antes de exportar el reporte.
-- Para inspecciones distintas, exporta primero y luego pulsa Nueva inspección.
-- Cada técnico mantiene sus datos en su propio celular; los informes se consolidan cuando los envía a supervisión.
-- Abrir HTML local no instala una PWA completa ni garantiza acceso compartido entre navegadores.
+Publicación:
+1. En el repositorio CHECKLIST_MOTORES_ALMAR, reemplazar index.html y sw.js.
+2. Agregar el archivo nuevo assets.js en la raíz.
+3. Mantener data.js, xlsx_offline.js, manifest.webmanifest y PLANTILLA_ORIGINAL.xlsx.
+4. Commit changes.
+5. Esperar GitHub Pages y actualizar la aplicación en Android.
 
-COMPATIBILIDAD
-Preparada para Chrome en Android. En algunos teléfonos, el gestor de archivos puede abrir HTML en un visor que no permite descargas; en ese caso selecciona Abrir con Chrome.
+Nota: el listado original tiene 46 registros y conserva las estaciones, posiciones, códigos SAP, números de serie y descripciones tal como aparecen en el archivo. Se rellenaron hacia abajo las celdas vacías de estación para asociar cada motor con su estación.
